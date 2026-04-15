@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "title": "Asia Creative Travel — Thiên Nhiên Tuyệt Đẹp. Ẩm Thực Đặc Sắc. Đa Dạng Văn Hóa.",
+    "description": "DMC uy tín tại Việt Nam & Đông Dương từ 2018. Tour tùy chỉnh riêng tư qua Việt Nam, Campuchia & Lào — thiết kế bởi chuyên gia bản địa."
+  },
+  "nav": {
+    "tours": "Tour",
+    "tourStyles": "Loại Tour",
+    "about": "Về Chúng Tôi",
+    "b2b": "Đối Tác B2B",
+    "blog": "Blog",
+    "contact": "Liên Hệ",
+    "tailorMade": "Tour Riêng"
+  },
+  "hero": {
+    "tagline": "Kiến Tạo Hành Trình Khác Biệt",
+    "subtitle": "Thiên nhiên tuyệt đẹp. Ẩm thực đặc sắc. Đa dạng văn hóa. Tour riêng tư qua Việt Nam, Campuchia & Lào — thiết kế bởi chuyên gia bản địa.",
+    "exploreTours": "Khám Phá Tour",
+    "partnerWithUs": "Hợp Tác Cùng Chúng Tôi"
+  },
+  "destinations": {
+    "vietnam": "Việt Nam",
+    "cambodia": "Campuchia",
+    "laos": "Lào",
+    "vietnamCambodia": "Việt Nam & Campuchia",
+    "vietnamLaos": "Việt Nam & Lào",
+    "indochina": "Việt Nam, Campuchia & Lào",
+    "viewAll": "Xem Tất Cả Tour"
+  },
+  "tourStyles": {
+    "culturalHistorical": "Văn Hóa & Lịch Sử",
+    "adventure": "Phiêu Lưu",
+    "honeymoon": "Trăng Mật",
+    "miceIncentive": "MICE & Sự Kiện",
+    "golf": "Golf"
+  },
+  "about": {
+    "aboutUs": "Câu Chuyện Của Chúng Tôi",
+    "ourTeam": "Ban Điều Hành",
+    "registration": "Đăng Ký Kinh Doanh",
+    "whyUs": "Tại Sao Chọn Chúng Tôi",
+    "policy": "Du Lịch Bền Vững"
+  },
+  "common": {
+    "readMore": "Đọc Thêm",
+    "viewDetails": "Xem Chi Tiết",
+    "getQuote": "Nhận Báo Giá",
+    "startPlanning": "Bắt Đầu Lên Kế Hoạch",
+    "learnMore": "Tìm Hiểu Thêm",
+    "days": "Ngày",
+    "from": "Từ",
+    "perPerson": "/ người",
+    "sendInquiry": "Gửi Yêu Cầu",
+    "applyPartnership": "Đăng Ký Đối Tác",
+    "requestRates": "Yêu Cầu Giá B2B"
+  },
+  "footer": {
+    "tagline": "Thiên nhiên tuyệt đẹp. Ẩm thực đặc sắc. Đa dạng văn hóa. Dịch vụ xuất sắc.",
+    "quickLinks": "Liên Kết Nhanh",
+    "tourStyles": "Loại Tour",
+    "legal": "Pháp Lý",
+    "terms": "Điều Khoản & Điều Kiện",
+    "privacy": "Chính Sách Bảo Mật",
+    "bookingConditions": "Điều Kiện Đặt Tour",
+    "cancellation": "Chính Sách Hủy & Hoàn Tiền",
+    "followUs": "Theo Dõi",
+    "copyright": "© {year} Asia Creative Travel Ltd. Bảo lưu mọi quyền."
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "title": "Asia Creative Travel — Spectacular Nature. Exceptional Cuisine. Cultural Diversity.",
+    "description": "Vietnam & Indochina's trusted DMC since 2018. Private customized tours through Vietnam, Cambodia & Laos — crafted by local experts who call this home."
+  },
+  "nav": {
+    "tours": "Tours",
+    "tourStyles": "Tour Styles",
+    "about": "About",
+    "b2b": "B2B Partners",
+    "blog": "Blog",
+    "contact": "Contact",
+    "tailorMade": "Tailor-Made"
+  },
+  "hero": {
+    "tagline": "Crafted for the Curious",
+    "subtitle": "Spectacular nature. Exceptional cuisine. Cultural diversity. Private customized tours through Vietnam, Cambodia & Laos — designed by people who call this home.",
+    "exploreTours": "Explore Tours",
+    "partnerWithUs": "Partner With Us"
+  },
+  "destinations": {
+    "vietnam": "Vietnam",
+    "cambodia": "Cambodia",
+    "laos": "Laos",
+    "vietnamCambodia": "Vietnam & Cambodia",
+    "vietnamLaos": "Vietnam & Laos",
+    "indochina": "Vietnam, Cambodia & Laos",
+    "viewAll": "View All Tours"
+  },
+  "tourStyles": {
+    "culturalHistorical": "Cultural & Historical",
+    "adventure": "Adventure",
+    "honeymoon": "Honeymoon",
+    "miceIncentive": "MICE & Incentive",
+    "golf": "Golf"
+  },
+  "about": {
+    "aboutUs": "Our Story",
+    "ourTeam": "Management Board",
+    "registration": "Company Registration",
+    "whyUs": "Why Booking With Us",
+    "policy": "Sustainable Travel"
+  },
+  "common": {
+    "readMore": "Read More",
+    "viewDetails": "View Details",
+    "getQuote": "Get a Quote",
+    "startPlanning": "Start Planning",
+    "learnMore": "Learn More",
+    "days": "Days",
+    "from": "From",
+    "perPerson": "per person",
+    "sendInquiry": "Send Inquiry",
+    "applyPartnership": "Apply for Partnership",
+    "requestRates": "Request B2B Rates"
+  },
+  "footer": {
+    "tagline": "Spectacular nature. Exceptional cuisine. Cultural diversity. Excellent service.",
+    "quickLinks": "Quick Links",
+    "tourStyles": "Tour Styles",
+    "legal": "Legal",
+    "terms": "Terms & Conditions",
+    "privacy": "Privacy Policy",
+    "bookingConditions": "Booking Conditions",
+    "cancellation": "Cancellation & Refund",
+    "followUs": "Follow Us",
+    "copyright": "© {year} Asia Creative Travel Ltd. All rights reserved."
+  }
+}

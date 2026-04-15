@@ -1,0 +1,12 @@
+export { HeroSection } from "./HeroSection";
+export { StatsBar } from "./StatsBar";
+export { DestinationShowcase } from "./DestinationShowcase";
+export { FeaturedTours } from "./FeaturedTours";
+export { StyleShowcase } from "./StyleShowcase";
+export { WhyChooseUs } from "./WhyChooseUs";
+export { TrustBadges } from "./TrustBadges";
+export { VideoTestimonial } from "./VideoTestimonial";
+export { CustomerGallery } from "./CustomerGallery";
+export { B2BSection } from "./B2BSection";
+export { TestimonialCarousel } from "./TestimonialCarousel";
+export { CTABanner } from "./CTABanner";

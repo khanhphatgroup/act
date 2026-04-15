@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "title": "Asia Creative Travel — 壮丽自然. 卓越美食. 多元文化.",
+    "description": "越南与印度支那值得信赖的DMC（自2018年起）。越南、柬埔寨和老挝私人定制旅游 — 由当地专家精心设计。"
+  },
+  "nav": {
+    "tours": "旅游线路",
+    "tourStyles": "旅游风格",
+    "about": "关于我们",
+    "b2b": "B2B合作",
+    "blog": "博客",
+    "contact": "联系我们",
+    "tailorMade": "定制旅游"
+  },
+  "hero": {
+    "tagline": "为好奇者精心打造",
+    "subtitle": "壮丽自然。卓越美食。多元文化。穿越越南、柬埔寨和老挝的私人定制之旅 — 由当地专家精心设计。",
+    "exploreTours": "探索旅游线路",
+    "partnerWithUs": "成为合作伙伴"
+  },
+  "destinations": {
+    "vietnam": "越南",
+    "cambodia": "柬埔寨",
+    "laos": "老挝",
+    "vietnamCambodia": "越南 & 柬埔寨",
+    "vietnamLaos": "越南 & 老挝",
+    "indochina": "越南、柬埔寨 & 老挝",
+    "viewAll": "查看所有线路"
+  },
+  "tourStyles": {
+    "culturalHistorical": "文化与历史",
+    "adventure": "探险",
+    "honeymoon": "蜜月",
+    "miceIncentive": "会奖旅游",
+    "golf": "高尔夫"
+  },
+  "about": {
+    "aboutUs": "我们的故事",
+    "ourTeam": "管理团队",
+    "registration": "公司注册",
+    "whyUs": "为什么选择我们",
+    "policy": "可持续旅游"
+  },
+  "common": {
+    "readMore": "了解更多",
+    "viewDetails": "查看详情",
+    "getQuote": "获取报价",
+    "startPlanning": "开始规划",
+    "learnMore": "了解更多",
+    "days": "天",
+    "from": "起价",
+    "perPerson": "/人",
+    "sendInquiry": "发送询价",
+    "applyPartnership": "申请合作",
+    "requestRates": "获取B2B报价"
+  },
+  "footer": {
+    "tagline": "壮丽自然。卓越美食。多元文化。卓越服务。",
+    "quickLinks": "快速链接",
+    "tourStyles": "旅游风格",
+    "legal": "法律信息",
+    "terms": "条款与条件",
+    "privacy": "隐私政策",
+    "bookingConditions": "预订条件",
+    "cancellation": "取消与退款政策",
+    "followUs": "关注我们",
+    "copyright": "© {year} Asia Creative Travel Ltd. 保留所有权利。"
+  }
+}
